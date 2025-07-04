@@ -7,4 +7,4 @@ A: Session locking detected your data being used elsewhere.
 A: Use `DataNova:Wipe(userId)` in server context.
 
 ### Q: Is it compatible with ProfileService?
-A: Not directly, but it's designed to mimic and improve on the experience.
+A: Not directly, but it's designed to mimic and improve on the experience. Basically better but at the sime time not.
