@@ -5,5 +5,6 @@
 
 ```lua
 local DataNova = require(game.ServerScriptService.DataNova)
+```
 
 3. Delete The ThumbnailCamera and README
