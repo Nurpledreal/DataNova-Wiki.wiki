@@ -15,6 +15,10 @@ Returns the loaded data table.
 ### Set(player, key, value)
 Sets a top-level field in the profile.
 
+**Notice:** The `Set()` function is **required** to mark the data as changed.  
+Without calling `Set()`, changes will **not** be saved!
+
+
 ### OnUpdate(player, callback)
 Triggers when data is updated via Set.
 
