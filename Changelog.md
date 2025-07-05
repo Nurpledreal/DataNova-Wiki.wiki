@@ -1,7 +1,6 @@
 # 📜 Changelog
 
 ## v3.0
-- Removed The OnUpdate Function And Made The Set Data Functions More Independent
 - Ensured Exploit Protection
 
 ## v2.0
