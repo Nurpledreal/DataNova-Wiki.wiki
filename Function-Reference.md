@@ -89,22 +89,6 @@ DataNova:Subract(player, "Coins", 5)
 ```
 ---
 
-### `OnUpdate(player: Player, callback: (profile: table) -> ())`
-
-Registers a function that runs every time the player's data is updated using Set, Add, or Subract.
-
-**Parameters**
-- `player` (`Player`)
-- `callback` (`function`): A function that receives the profile table as its argument.
-
-**Example**
-```lua
-DataNova:OnUpdate(player, function(profile)
-	print("Data changed! Coins:", profile.Coins)
-end)
-```
----
-
 ### `SaveProfile(player: Player) → boolean`
 
 Saves the player's profile to the DataStore manually.
