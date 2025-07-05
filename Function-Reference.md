@@ -41,7 +41,7 @@ end
 
 Sets a top-level key in the profile and triggers update callbacks.
 
-**`⚠️ IMPORTANT: This function must be used for changes to be saved.`**
+**`⚠️ IMPORTANT: This function aswell as Add() and Subtract() must be used for changes to be saved.`**
 
 **Parameters**
 - `player` (`Player`)
