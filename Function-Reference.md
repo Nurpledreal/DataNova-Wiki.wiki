@@ -18,6 +18,7 @@ Loads and merges player data from DataStore. Uses a retry system and session loc
 ```lua
 local profile = DataNova:LoadProfile(player, {Coins = 0, XP = 0})
 ```
+---
 
 ### `GetProfile(player: Player) → table?`
 
@@ -36,6 +37,7 @@ if profile then
 	print(profile.Coins)
 end
 ```
+---
 
 ### `Set(player: Player, key: string, value: any)`
 
@@ -55,6 +57,8 @@ Sets a top-level key in the profile and triggers update callbacks.
 ```lua
 DataNova:Set(player, "Coins", 100)
 ```
+---
+
 ### `Add(player: Player, key: string, value: number)`
 
 Increments a numeric field in the player's profile.
@@ -68,6 +72,7 @@ Increments a numeric field in the player's profile.
 ```lua
 DataNova:Add(player, "Coins", 10)
 ```
+---
 
 ### `Subract(player: Player, key: string, value: number)`
 
@@ -82,6 +87,7 @@ Subtracts a number from a numeric field in the player's profile.
 ```lua
 DataNova:Subract(player, "Coins", 5)
 ```
+---
 
 ### `OnUpdate(player: Player, callback: (profile: table) -> ())`
 
@@ -97,6 +103,7 @@ DataNova:OnUpdate(player, function(profile)
 	print("Data changed! Coins:", profile.Coins)
 end)
 ```
+---
 
 ### `SaveProfile(player: Player) → boolean`
 
@@ -114,6 +121,7 @@ if not DataNova:SaveProfile(player) then
 	warn("Failed to save profile")
 end
 ```
+---
 
 ### `Wipe(userId: number) → boolean`
 
